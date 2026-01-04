@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>QuickNews | Global Pulse</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav class="site-nav">
+        <div class="nav-container wrapper flex-row">
+            <div class="site-logo" onclick="window.location.reload()">
+                <h2>Quick<span>News</span></h2>
+            </div>
+            
+            <div class="category-pills">
+                <button class="pill" onclick="searchTopic('Economy')">Economy</button>
+                <button class="pill" onclick="searchTopic('Gaming')">Gaming</button>
+                <button class="pill" onclick="searchTopic('Health')">Health</button>
+                <button class="pill" onclick="searchTopic('Science')">Science</button>
+            </div>
+
+            <div class="search-engine-box flex-row">
+                <input type="text" id="user-search-input" placeholder="Type here...">
+                <button id="search-action-trigger">Find</button>
+            </div>
+        </div>
+    </nav>
+
+    <main class="wrapper">
+        <div id="news-feed-engine" class="grid-layout">
+            </div>
+    </main>
+
+    <template id="news-item-blueprint">
+        <article class="news-card">
+            <div class="card-visual">
+                <img src="" alt="Thumbnail" class="hero-img">
+            </div>
+            <div class="card-body">
+                <h3 class="title-text"></h3>
+                <p class="metadata"><span class="origin"></span> • <span class="pub-time"></span></p>
+                <p class="summary-text"></p>
+            </div>
+        </article>
+    </template>
+
+    <script src="script.js"></script>
+</body>
+</html>
